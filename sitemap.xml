@@ -1,16 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://katakacranes.com/</loc></url>
-  <url><loc>https://katakacranes.com/services.html</loc></url>
-  <url><loc>https://katakacranes.com/fleet.html</loc></url>
-  <url><loc>https://katakacranes.com/why-kataka.html</loc></url>
-  <url><loc>https://katakacranes.com/industries.html</loc></url>
-  <url><loc>https://katakacranes.com/safety.html</loc></url>
-  <url><loc>https://katakacranes.com/guides.html</loc></url>
-  <url><loc>https://katakacranes.com/guide-choosing-a-crane-supplier.html</loc></url>
-  <url><loc>https://katakacranes.com/guide-choosing-the-right-crane.html</loc></url>
-  <url><loc>https://katakacranes.com/guide-site-preparation.html</loc></url>
-  <url><loc>https://katakacranes.com/faq.html</loc></url>
-  <url><loc>https://katakacranes.com/about.html</loc></url>
-  <url><loc>https://katakacranes.com/contact.html</loc></url>
+  <url><loc>https://katakacranes.com/</loc><lastmod>2026-12-03</lastmod><priority>1.0</priority></url>
+  <url><loc>https://katakacranes.com/services.html</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority></url>
+  <url><loc>https://katakacranes.com/fleet.html</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority></url>
+  <url><loc>https://katakacranes.com/why-kataka.html</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority></url>
+  <url><loc>https://katakacranes.com/industries.html</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://katakacranes.com/safety.html</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://katakacranes.com/guides.html</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://katakacranes.com/guide-choosing-a-crane-supplier.html</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://katakacranes.com/guide-choosing-the-right-crane.html</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://katakacranes.com/guide-site-preparation.html</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://katakacranes.com/service-areas.html</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://katakacranes.com/faq.html</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://katakacranes.com/about.html</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://katakacranes.com/contact.html</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority></url>
 </urlset>

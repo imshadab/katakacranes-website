@@ -367,3 +367,6 @@ table.spec{width:100%;border-collapse:collapse;font-size:16px;min-width:640px}
   body{padding-bottom:64px}
   .jump{top:84px}
 }
+.area-block{padding:clamp(40px,5vw,64px) 0;border-bottom:1px solid var(--line);scroll-margin-top:150px;max-width:860px}
+.area-block:last-child{border-bottom:0}
+.area-block .checklist{margin:8px 0 22px}
