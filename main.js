@@ -1,10 +1,10 @@
 (function () {
   "use strict";
   var WA_NUMBER = "919658015596";
-  var EMAIL = "operations@katakacranes.com";
+  var EMAIL = "sales@katakacranes.com";
 
   /* ---------- Dropdown menus ---------- */
-  var desktop = window.matchMedia("(min-width: 1021px)");
+  var desktop = window.matchMedia("(min-width: 1121px)");
   var items = Array.prototype.slice.call(document.querySelectorAll(".has-dropdown"));
 
   function closeAll(except) {
