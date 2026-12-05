@@ -370,3 +370,6 @@ table.spec{width:100%;border-collapse:collapse;font-size:16px;min-width:640px}
 .area-block{padding:clamp(40px,5vw,64px) 0;border-bottom:1px solid var(--line);scroll-margin-top:150px;max-width:860px}
 .area-block:last-child{border-bottom:0}
 .area-block .checklist{margin:8px 0 22px}
+
+.steps-list{padding-left:1.3em;margin:0 0 24px}.steps-list li{margin-bottom:10px;padding-left:4px}
+.reason h3 a{text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underline-offset:5px}
